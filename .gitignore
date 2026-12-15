@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.cache/
+
+# Datasets / TFRecords (nunca versionar)
+data/
+*.tfrec
+*.tfrec.idx
+
+# Containers, pesos e checkpoints
+*.sif
+*.pt
+*.pth
+*.ckpt
+**/weights/
+**/pesos/
+
+# Saidas de execucao (regeneraveis)
+**/results/
+**/logs/
+v2/bateria/
+v2/analise/cache/
+v2/analise/saida*/
+v2/xai/saida/
+v2/xai/treino/
+v2/xai/teste/
+v2/cruzado/saida/
+v2/cruzado/treino/
+v2/baterias/estado.json*

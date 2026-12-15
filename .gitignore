@@ -1,9 +1,11 @@
+# Este repositorio e clonado como <projeto>/v2 (veja o README).
+# data/, containers/, weights_cache/ e logs/ ficam FORA dele, na pasta do projeto.
+
 # Python
 __pycache__/
 *.py[cod]
-.cache/
 
-# Datasets / TFRecords (nunca versionar)
+# Datasets / TFRecords: nunca versionar
 data/
 *.tfrec
 *.tfrec.idx
@@ -13,18 +15,24 @@ data/
 *.pt
 *.pth
 *.ckpt
+*.npz
 **/weights/
 **/pesos/
 
 # Saidas de execucao (regeneraveis)
-**/results/
-**/logs/
-v2/bateria/
-v2/analise/cache/
-v2/analise/saida*/
-v2/xai/saida/
-v2/xai/treino/
-v2/xai/teste/
-v2/cruzado/saida/
-v2/cruzado/treino/
-v2/baterias/estado.json*
+.cache/
+.jobtmp/
+results/
+bateria/
+logs/
+analise/cache/
+analise/saida*/
+xai/saida/
+xai/treino/
+xai/teste/
+cruzado/saida/
+cruzado/treino/
+baterias/estado.json*
+baterias/.trava_submeter/
+*.pid
+*.vivo
